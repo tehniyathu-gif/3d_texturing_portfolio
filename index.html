@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehniyath Unnisa Begum &middot; 3D Texturing Artist - ComfyUI Pipeline Specialist</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="portfolio-data.js"></script>
+  <style>
+    .f-cormorant { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .f-dm { font-family: 'DM Sans', sans-serif; }
+    html { scroll-behavior: smooth; }
+    .page-view { display: none !important; }
+    .page-view.active { display: block !important; }
+    .placeholder-dark { background: radial-gradient(circle at 60% 35%, #3b1812 0%, #221411 65%, #160d0b 100%); }
+    .placeholder-dark-2 { background: radial-gradient(circle at 30% 70%, #2c1410 0%, #221411 50%, #160d0b 100%); }
+  </style>
+</head>
+<body class="bg-[#ede2d2] text-[#221411] antialiased m-0 p-0 f-dm selection:bg-[#59231a] selection:text-[#f8f4ec]">
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER
+       ═══════════════════════════════════════════════════════════ -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-40 transition-colors duration-300 text-[#f8f4ec]">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex items-center justify-between">
+      <button type="button" onclick="navigate('home')" class="flex items-center gap-3.5 cursor-pointer group text-left">
+        <span id="logo-mark" class="w-10 h-10 rounded-full bg-[#f8f4ec] text-[#221411] flex items-center justify-center text-sm font-semibold f-cormorant italic transition-transform group-hover:scale-105">TB</span>
+        <span id="header-name" class="text-base md:text-lg font-medium tracking-tight">Tehniyath Unnisa Begum</span>
+      </button>
+      <nav class="flex items-center gap-7 md:gap-9 text-xs md:text-sm tracking-wide">
+        <button type="button" id="nav-projects" onclick="navigate('projects')" class="pb-1 border-b-2 border-transparent hover:opacity-80 transition cursor-pointer">Projects</button>
+        <button type="button" id="nav-me" onclick="navigate('me')" class="pb-1 border-b-2 border-transparent hover:opacity-80 transition cursor-pointer">ME</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 1: HOME
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="view-home" class="page-view active relative min-h-screen w-full overflow-hidden placeholder-dark text-[#f8f4ec]">
+    <div class="absolute inset-0 pointer-events-none">
+      <div id="home-portrait-box" class="hidden md:flex absolute right-12 top-24 bottom-24 w-[38%] rounded-3xl border border-[#f8f4ec]/10 bg-gradient-to-b from-[#3b1812]/35 to-[#160d0b]/70 items-center justify-center text-center p-8 overflow-hidden">
+        <div class="space-y-2 opacity-60">
+          <span class="text-[10px] uppercase tracking-[0.35em] text-[#e3d3be] block">Background Portrait</span>
+          <p class="text-xs text-[#d6c7b4]">Add your warm-toned portrait in portfolio-data.js</p>
+        </div>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#160d0b]/90 via-[#221411]/65 to-transparent"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl w-full mx-auto px-6 md:px-12 pb-14 md:pb-20 pt-32 md:pt-0 flex flex-col md:flex-row md:items-center justify-between gap-8 min-h-screen">
+      <div class="space-y-4 max-w-2xl">
+        <div class="w-20 h-[2px] bg-[#a84a28]"></div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-normal f-cormorant italic leading-[1.24]">
+          Hi,<br/>
+          I’m <span id="hero-name" class="text-[#e3a87c] font-semibold">Tehniyath Unnisa Begum</span>, a<br/>
+          <span id="hero-role" class="text-[#e3a87c] font-semibold">3D Texturing Artist - ComfyUI Pipeline Specialist</span><br/>
+          <span id="hero-location" class="text-[#e3d3be]/90">from Hyderabad, Telangana, India...</span>
+        </h1>
+        <div class="pt-1">
+          <span class="text-[11px] uppercase tracking-[0.32em] text-[#d6c7b4]/75">PBR Material Authoring &middot; UDIM Pipelines &middot; ComfyUI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 2: PROJECTS
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="view-projects" class="page-view pt-28 pb-24">
+    <div class="max-w-6xl mx-auto px-6 md:px-10 space-y-20">
+
+      <!-- Showreel -->
+      <div class="space-y-8">
+        <div class="flex flex-wrap items-baseline justify-between gap-4">
+          <h1 class="text-4xl md:text-5xl font-normal f-cormorant italic text-[#221411]">Projects</h1>
+          <span class="text-[11px] uppercase tracking-[0.3em] text-[#78685c]">Substance 3D Painter &middot; Photoshop &middot; ComfyUI</span>
+        </div>
+        <div id="showreel-container" class="relative w-full aspect-video rounded-2xl overflow-hidden placeholder-dark text-[#f8f4ec] border border-[#221411]/20 shadow-2xl flex flex-col items-center justify-center text-center p-8 space-y-4">
+          <div class="w-20 h-20 rounded-full bg-[#59231a] text-[#f8f4ec] flex items-center justify-center shadow-xl">
+            <svg class="w-8 h-8 fill-current translate-x-0.5" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+          <span id="reel-eyebrow" class="text-[10px] uppercase tracking-[0.45em] text-[#e3d3be]/80">3D Texturing Showreel &middot; In Production</span>
+          <h2 id="reel-title" class="text-3xl md:text-5xl f-cormorant italic">Surface Storytelling &amp; PBR Craft</h2>
+          <p id="reel-subtitle" class="text-xs text-[#d6c7b4] max-w-md">Multi-UDIM asset painting, physical roughness breakup, and ComfyUI seamless material synthesis.</p>
+        </div>
+      </div>
+
+      <!-- PBR Texture Channel Explorer (4 Boxes from V4) -->
+      <div class="space-y-6">
+        <div class="flex flex-wrap items-end justify-between gap-4 pb-4 border-b border-[#221411]/15">
+          <div>
+            <span class="text-[10px] uppercase tracking-[0.35em] text-[#59231a] font-semibold block mb-1">Material Breakdown</span>
+            <h3 class="text-3xl font-semibold f-cormorant italic">PBR Texture Channel Explorer</h3>
+          </div>
+          <span class="text-xs uppercase tracking-widest text-[#78685c]">04 Core Channels</span>
+        </div>
+        <div id="pbr-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <!-- Populated from portfolio-data.js -->
+        </div>
+      </div>
+
+      <!-- Selected Texturing Works (V3 Staggered 2-Column Masonry) -->
+      <div class="space-y-8">
+        <div class="flex items-baseline justify-between pb-4 border-b border-[#221411]/15">
+          <h3 class="text-3xl font-semibold f-cormorant italic">Selected Texturing Works</h3>
+          <span id="works-count" class="text-xs uppercase tracking-widest text-[#78685c]">08 Studies</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+          <div id="masonry-left" class="space-y-8"></div>
+          <div id="masonry-right" class="space-y-8 md:mt-14"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 3: ME
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="view-me" class="page-view">
+    <div class="relative pt-32 pb-20 bg-[#e3d3be]/60 border-b border-[#221411]/15">
+      <div class="max-w-6xl mx-auto px-6 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-14">
+        <div class="space-y-5">
+          <h1 class="text-4xl md:text-5xl font-semibold f-cormorant italic text-[#221411]">Personal Information</h1>
+          <p class="text-sm text-[#5e5045] leading-relaxed">
+            3D Texturing Artist and Pipeline Specialist pursuing a Bachelor of Fine Arts in Animation and VFX at JNAFAU, Hyderabad (consistently ranked in the Top 5% of class).
+          </p>
+          <p class="text-sm text-[#5e5045] leading-relaxed">
+            Focused on physically calibrated PBR surface authoring, multi-UDIM asset painting, photorealistic weathering &amp; patina storytelling, and integrating ComfyUI diffusion graphs for seamless texture synthesis and PBR map generation.
+          </p>
+          <div class="pt-2 space-y-1.5 text-xs text-[#78685c]">
+            <p><strong class="text-[#221411]">Software:</strong> <span id="me-tools">Adobe Substance 3D Painter &middot; Adobe Photoshop &middot; Autodesk Maya &middot; ComfyUI Workflows (AI)</span></p>
+            <p><strong class="text-[#221411]">Languages:</strong> <span id="me-languages">English (Professional Working) &middot; Hindi (Professional Working)</span></p>
+          </div>
+        </div>
+        <div class="space-y-5">
+          <h2 class="text-4xl md:text-5xl font-semibold f-cormorant italic uppercase tracking-wide text-[#221411]">Pipeline &amp; Focus</h2>
+          <p id="me-role-quote" class="text-lg f-cormorant italic text-[#a84a28] font-semibold">“3D Texturing Artist - ComfyUI Pipeline Specialist”.</p>
+          <p class="text-sm text-[#5e5045] leading-relaxed">
+            B.F.A. in Animation &amp; VFX at Jawaharlal Nehru Architecture and Fine Arts University, Masab Tank, Hyderabad (2023 – 2027). Combining layered Substance 3D Painter workflows — smart masks, curvature wear, roughness variation, and UDIM packing — with node-based ComfyUI texture generation.
+          </p>
+          <div class="pt-2">
+            <a id="cv-download-link" href="Tehniyath_Unnisa_Begum_CV_Texturing.pdf" target="_blank" rel="noopener" class="inline-block px-7 py-3 rounded-full bg-[#59231a] text-[#f8f4ec] text-xs uppercase tracking-widest font-semibold hover:bg-[#a84a28] transition shadow cursor-pointer no-underline">
+              CV Download
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 grid grid-cols-1 md:grid-cols-2 gap-14 items-start">
+      <div class="space-y-6">
+        <h2 id="me-name" class="text-2xl font-semibold tracking-widest uppercase text-[#221411]">Tehniyath Unnisa Begum</h2>
+        <div id="me-social-links" class="space-y-2 text-xs uppercase tracking-widest text-[#59231a] font-medium">
+          <p class="text-[#78685c] normal-case tracking-normal">Add your ArtStation, LinkedIn, Vimeo &amp; IMDb links in portfolio-data.js when ready.</p>
+        </div>
+      </div>
+      <div class="space-y-6 md:pt-10">
+        <h2 class="text-4xl font-semibold f-cormorant italic text-[#221411]">Get in Touch</h2>
+        <div class="space-y-3">
+          <div><button type="button" onclick="openInquireModal()" id="me-email-btn" class="text-lg text-[#59231a] underline underline-offset-4 hover:text-[#a84a28] transition cursor-pointer">tehniyath.u@gmail.com</button></div>
+          <div><button type="button" onclick="openInquireModal()" id="me-phone-btn" class="text-base text-[#221411] hover:text-[#59231a] transition cursor-pointer">+91 94413 61562</button></div>
+          <p id="me-location" class="text-xs text-[#78685c]">Hyderabad, Telangana, India</p>
+        </div>
+        <div class="w-48 border-b-2 border-dotted border-[#221411]/30 pt-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Modal -->
+  <div id="inquire-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#221411]/70 backdrop-blur-sm p-4" onclick="if(event.target===this) closeInquireModal()">
+    <div class="w-full max-w-md rounded-2xl bg-[#ede2d2] text-[#221411] border border-[#221411]/20 shadow-2xl p-7 space-y-6 relative">
+      <button type="button" onclick="closeInquireModal()" aria-label="Close" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-[#e3d3be] text-[#221411] hover:bg-[#59231a] hover:text-[#f8f4ec] transition flex items-center justify-center text-lg leading-none cursor-pointer">&times;</button>
+      <div class="space-y-1 pr-8">
+        <span class="text-[10px] uppercase tracking-[0.35em] text-[#59231a] font-semibold block">Direct Inquiry</span>
+        <h3 id="modal-name" class="text-3xl font-semibold f-cormorant italic text-[#221411]">Tehniyath Unnisa Begum</h3>
+        <p id="modal-location" class="text-xs text-[#5e5045]">Hyderabad, Telangana, India</p>
+      </div>
+      <div class="space-y-3">
+        <div class="p-4 rounded-xl bg-[#e3d3be] border border-[#221411]/10 flex items-center justify-between gap-3">
+          <div class="min-w-0"><span class="text-[10px] uppercase tracking-widest text-[#a84a28] font-semibold block">Email</span><span id="modal-email" class="text-sm font-medium text-[#221411] truncate block">tehniyath.u@gmail.com</span></div>
+          <button type="button" onclick="copyContact(window.PORTFOLIO_DATA?.artist?.email || 'tehniyath.u@gmail.com', this)" class="shrink-0 px-3.5 py-1.5 rounded-lg bg-[#59231a] text-[#f8f4ec] text-[11px] uppercase tracking-wider font-semibold hover:bg-[#a84a28] transition cursor-pointer">Copy</button>
+        </div>
+        <div class="p-4 rounded-xl bg-[#e3d3be] border border-[#221411]/10 flex items-center justify-between gap-3">
+          <div><span class="text-[10px] uppercase tracking-widest text-[#a84a28] font-semibold block">Phone / WhatsApp</span><span id="modal-phone" class="text-sm font-medium text-[#221411] block">+91 94413 61562</span></div>
+          <button type="button" onclick="copyContact(window.PORTFOLIO_DATA?.artist?.phone || '+91 94413 61562', this)" class="shrink-0 px-3.5 py-1.5 rounded-lg bg-[#59231a] text-[#f8f4ec] text-[11px] uppercase tracking-wider font-semibold hover:bg-[#a84a28] transition cursor-pointer">Copy</button>
+        </div>
+      </div>
+      <div class="pt-1 flex gap-2.5">
+        <a id="modal-gmail-link" href="https://mail.google.com/mail/?view=cm&to=tehniyath.u%40gmail.com&su=3D%20Texturing%20Portfolio%20Inquiry" target="_blank" rel="noopener" class="flex-1 text-center px-4 py-2.5 rounded-xl bg-[#221411] text-[#f8f4ec] text-xs uppercase tracking-widest font-semibold hover:bg-[#59231a] transition">Compose in Gmail</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function navigate(page) {
+      document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
+      document.getElementById('view-' + page).classList.add('active');
+      const header = document.getElementById('site-header');
+      const logo = document.getElementById('logo-mark');
+      const navP = document.getElementById('nav-projects');
+      const navM = document.getElementById('nav-me');
+      navP.classList.remove('border-[#59231a]');
+      navM.classList.remove('border-[#59231a]');
+      if (page === 'home') {
+        header.className = 'fixed top-0 left-0 right-0 z-40 transition-colors duration-300 text-[#f8f4ec] bg-transparent';
+        logo.className = 'w-10 h-10 rounded-full bg-[#f8f4ec] text-[#221411] flex items-center justify-center text-sm font-semibold f-cormorant italic transition-transform group-hover:scale-105';
+      } else {
+        header.className = 'fixed top-0 left-0 right-0 z-40 transition-colors duration-300 text-[#221411] bg-[#ede2d2]/95 backdrop-blur-sm border-b border-[#221411]/10';
+        logo.className = 'w-10 h-10 rounded-full bg-[#221411] text-[#f8f4ec] flex items-center justify-center text-sm font-semibold f-cormorant italic transition-transform group-hover:scale-105';
+        if (page === 'projects') navP.classList.add('border-[#59231a]');
+        if (page === 'me') navM.classList.add('border-[#59231a]');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openInquireModal() { const m = document.getElementById('inquire-modal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+    function closeInquireModal() { const m = document.getElementById('inquire-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+    function copyContact(text, btn) { navigator.clipboard.writeText(text).then(() => { const o = btn.textContent; btn.textContent = 'Copied!'; setTimeout(() => btn.textContent = o, 1600); }); }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeInquireModal(); });
+
+    (function init() {
+      const d = window.PORTFOLIO_DATA;
+      if (!d) return;
+
+      if (d.artist) {
+        const a = d.artist;
+        if (a.name) { document.getElementById('header-name').textContent = a.name; document.getElementById('hero-name').textContent = a.name; document.getElementById('me-name').textContent = a.name; document.getElementById('modal-name').textContent = a.name; }
+        if (a.role) { document.getElementById('hero-role').textContent = a.role; document.getElementById('me-role-quote').textContent = '“' + a.role + '”.'; }
+        if (a.location) { document.getElementById('hero-location').textContent = 'from ' + a.location + '...'; document.getElementById('me-location').textContent = a.location; document.getElementById('modal-location').textContent = a.location; }
+        if (a.email) { document.getElementById('me-email-btn').textContent = a.email; document.getElementById('modal-email').textContent = a.email; document.getElementById('modal-gmail-link').href = 'https://mail.google.com/mail/?view=cm&to=' + encodeURIComponent(a.email) + '&su=3D%20Texturing%20Portfolio%20Inquiry'; }
+        if (a.phone) { document.getElementById('me-phone-btn').textContent = a.phone; document.getElementById('modal-phone').textContent = a.phone; }
+        if (a.cvUrl) document.getElementById('cv-download-link').href = a.cvUrl;
+        if (a.portraitImage) { const box = document.getElementById('home-portrait-box'); box.innerHTML = '<img src="' + a.portraitImage + '" alt="' + (a.name||'Portrait') + '" class="w-full h-full object-cover opacity-85" />'; box.classList.remove('p-8'); }
+        if (Array.isArray(a.socialLinks) && a.socialLinks.length) { document.getElementById('me-social-links').innerHTML = a.socialLinks.map(s => '<a href="' + s.url + '" target="_blank" rel="noopener" class="inline-block mr-5 underline underline-offset-4 hover:text-[#a84a28] transition">' + s.label + '</a>').join(''); }
+      }
+
+      if (d.showreel && d.showreel.embedUrl) {
+        const sc = document.getElementById('showreel-container');
+        sc.className = 'relative w-full aspect-video rounded-2xl overflow-hidden border border-[#221411]/20 shadow-2xl bg-[#160d0b]';
+        sc.innerHTML = '<iframe src="' + d.showreel.embedUrl + '" class="w-full h-full" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+      }
+
+      if (Array.isArray(d.pbrChannels)) {
+        document.getElementById('pbr-grid').innerHTML = d.pbrChannels.map((c, i) => {
+          const bg = i % 2 === 0 ? 'placeholder-dark' : 'placeholder-dark-2';
+          const media = c.image
+            ? '<img src="' + c.image + '" alt="' + c.label + '" class="w-full h-full object-cover" />'
+            : '<span class="text-[10px] uppercase tracking-widest text-[#d6c7b4]/55">' + c.placeholder + '</span>';
+          return '<div class="p-4 rounded-xl bg-[#e3d3be] border border-[#221411]/15 text-center space-y-2.5"><div class="aspect-video rounded-lg overflow-hidden ' + bg + ' flex items-center justify-center">' + media + '</div><span class="text-xs font-medium text-[#221411] block">' + c.label + '</span></div>';
+        }).join('');
+      }
+
+      if (Array.isArray(d.projects)) {
+        document.getElementById('works-count').textContent = String(d.projects.length).padStart(2, '0') + ' Studies';
+        const left = [], right = [];
+        d.projects.forEach((p, i) => {
+          const num = String(i + 1).padStart(2, '0');
+          const isLeft = i % 2 === 0;
+          const aspect = isLeft ? 'aspect-video' : 'aspect-[4/3]';
+          const bg = isLeft ? 'placeholder-dark' : 'placeholder-dark-2';
+          const media = p.thumbnail ? '<img src="' + p.thumbnail + '" alt="' + p.title + '" class="w-full h-full object-cover" />' : '<span class="text-[10px] uppercase tracking-widest text-[#d6c7b4]/60">' + num + ' &middot; Soon</span>';
+          const inner = '<div class="' + aspect + ' rounded-xl overflow-hidden ' + bg + ' flex items-center justify-center">' + media + '</div><span class="text-[10px] uppercase tracking-widest text-[#a84a28] font-semibold block">' + p.tools + '</span><h4 class="text-2xl f-cormorant italic font-semibold">' + p.title + '</h4><p class="text-xs text-[#5e5045] leading-relaxed">' + p.description + '</p>';
+          const card = p.videoUrl
+            ? '<a href="' + p.videoUrl + '" target="_blank" rel="noopener" class="block p-6 rounded-2xl bg-[#e3d3be] border border-[#221411]/15 space-y-3 hover:border-[#59231a]/50 transition">' + inner + '</a>'
+            : '<article class="p-6 rounded-2xl bg-[#e3d3be] border border-[#221411]/15 space-y-3">' + inner + '</article>';
+          (isLeft ? left : right).push(card);
+        });
+        document.getElementById('masonry-left').innerHTML = left.join('');
+        document.getElementById('masonry-right').innerHTML = right.join('');
+      }
+
+      if (d.profile) {
+        if (d.profile.tools) document.getElementById('me-tools').textContent = d.profile.tools;
+        if (d.profile.languages) document.getElementById('me-languages').textContent = d.profile.languages;
+      }
+    })();
+  </script>
+</body>
+</html>
