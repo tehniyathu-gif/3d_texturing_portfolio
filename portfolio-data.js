@@ -9,7 +9,6 @@ window.PORTFOLIO_DATA = {
     role: "3D Texturing Artist - ComfyUI Pipeline Specialist",
     location: "Hyderabad, Telangana, India",
     email: "tehniyath.u@gmail.com",
-    phone: "+91 94413 61562",
     cvUrl: "Tehniyath_Unnisa_Begum_CV_Texturing.pdf",
     // Optional: add a portrait photo path here when ready, e.g. "assets/images/portrait.jpg"
     portraitImage: "assets/images/portrait.jpg",
